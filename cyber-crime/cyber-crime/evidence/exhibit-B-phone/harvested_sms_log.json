@@ -1,0 +1,7 @@
+[
+  {"id": "SMS-001", "victim_masked": "XXXXXX7842", "sender": "BANK-SBIINB", "body": "OTP 482913 for txn of INR 24,500. Do not share.", "captured_at": "2026-03-02T10:04:12Z"},
+  {"id": "SMS-002", "victim_masked": "XXXXXX3390", "sender": "BANK-HDFCBK", "body": "OTP is 719204 valid 10 min for card ending 4477.", "captured_at": "2026-03-05T13:22:47Z"},
+  {"id": "SMS-003", "victim_masked": "XXXXXX9021", "sender": "BANK-ICICIB", "body": "Use OTP 305587 to authorise payment of INR 12,999.", "captured_at": "2026-03-09T08:41:03Z"},
+  {"id": "SMS-004", "victim_masked": "XXXXXX5567", "sender": "BANK-SBIINB", "body": "OTP 118804 for txn of INR 8,200. Do not share.", "captured_at": "2026-03-11T17:55:38Z"},
+  {"id": "SMS-005", "victim_masked": "XXXXXX2204", "sender": "BANK-AXISBK", "body": "OTP 663120 valid 5 min for online purchase.", "captured_at": "2026-03-14T21:10:29Z"}
+]

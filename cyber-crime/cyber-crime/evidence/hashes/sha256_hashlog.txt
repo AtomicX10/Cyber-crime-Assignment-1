@@ -1,0 +1,25 @@
+=== SHA-256 Hash Log — Operation Phantom Swipe ===
+Generated: 2026-08-20T06:50:44Z
+Hashing tool: sha256sum (coreutils) — simulating field use of a validated write-blocked hashing utility
+
+--- Exhibit A: Skimmer ---
+bac7374ba9e8729951b4add3ac58a219eb136dd7dd88d87da362c5449903a581  exhibit-A-skimmer/captured_tracks.csv
+7ace5188fa8a8ca48c0473858d930a12f57e15a7e379c97fbca9693c80ab4ddb  exhibit-A-skimmer/device_config.txt
+f3600e7ce0834c01c3828aed274d66f7ced24cde7b5f6918b7b196290b2d6503  exhibit-A-skimmer/photo_log.txt
+7ead02401a4bfa96dfd2122897d5f099bcf409be578c6e50702ee2aba62364b0  exhibit-A-skimmer/skimmer_raw_dump.bin
+dab22a00145a7964d1939f1f9a1c8db0a194ee405a13e4f843281793f0bad21d  exhibit-A-skimmer/photos/IMG_A001.jpg
+53d52ba62d87806e725eef7b5dbadd595d6b8fba50def0673375b1e7ce645348  exhibit-A-skimmer/photos/IMG_A002.jpg
+89a89a526b78c62405cfe4025f81e74e7fb45edb67efce8595ae929232974c5e  exhibit-A-skimmer/photos/IMG_A004.jpg
+2a6ea08f00e2262a7d206c31a573a9b106e4ae2318ae302ab8274da68ba2cd79  exhibit-A-skimmer/photos/IMG_A006.jpg
+
+--- Exhibit B: Phone ---
+227908d85ebf1c3d4c65fc676249d57da324e76112b08952b79ed9065e8c037e  exhibit-B-phone/courier_chat_log.txt
+5be4c85b4b4b0049f64dd73f462e701c149d9d5dd4534aa785fa6c629c85324b  exhibit-B-phone/fraud_app_manifest.txt
+b4881dbccb9b3987bc41dfa7354794abcd33c2d48f1638c6cad5c2c3aa32d246  exhibit-B-phone/gallery_log.txt
+be72f2a98c09bafb64789088e31b2e8dba05be79db6346e9800107d774114fdb  exhibit-B-phone/gps_coordinates.csv
+8bd211cc30f8528e5b04a59a96f035cbb1d984164df092d868955765cbeb4bab  exhibit-B-phone/harvested_sms_log.json
+17883d079f8bcb2f339a12ae99bb7097e786a5f3f2f78f8809545223404932c7  exhibit-B-phone/gallery/IMG_2026-03-11_1.jpg
+681d019220cf8b09c4e264129882107ef03ab82ad5ea8f6097b3b5e8dded337b  exhibit-B-phone/gallery/IMG_2026-03-16_1.jpg
+
+--- Exhibit B: Password-protected archive (hashed pre-crack, see docs/04) ---
+bc7aff053eb0ea4f74c660c01bbd479c6fe4b8a3a7fab8675460b627346f11a1  exhibit-B-phone/protected_evidence.zip

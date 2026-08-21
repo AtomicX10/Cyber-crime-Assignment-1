@@ -1,0 +1,6 @@
+id,latitude,longitude,timestamp_utc,note
+GPS-001,28.5245,77.1855,2026-03-14T08:50:00Z,ATM target - branch 1 (dummy coords, South Delhi area)
+GPS-002,28.5301,77.2010,2026-03-14T11:00:00Z,ATM target - branch 2
+GPS-003,28.5502,77.2502,2026-03-15T10:40:00Z,ATM target - branch 3
+GPS-004,28.5678,77.2100,2026-03-16T09:07:00Z,Drop point shared with courier
+GPS-005,28.4900,77.1000,2026-03-17T08:30:00Z,ATM target - branch 4

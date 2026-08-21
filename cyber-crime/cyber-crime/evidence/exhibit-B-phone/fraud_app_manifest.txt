@@ -1,0 +1,16 @@
+=== Exhibit B: Sideloaded Application Metadata ===
+App label (as displayed): "SBI RewardsPlus"  [NOTE: not a genuine bank app - impersonation]
+Package name (dummy): com.rewardsplus.utility
+Version: 1.4.2
+Install source: Sideloaded (APK via SMS link), not Play Store
+Install timestamp (dummy): 2026-02-27T19:14:02Z
+Requested permissions:
+  - RECEIVE_SMS
+  - READ_SMS
+  - SEND_SMS
+  - SYSTEM_ALERT_WINDOW (overlay)
+  - BIND_ACCESSIBILITY_SERVICE
+  - INTERNET
+  - ACCESS_FINE_LOCATION
+Certificate signer (dummy): self-signed, CN=unknown
+Remote C2 endpoint referenced in strings (dummy, non-resolving): hxxp://185.220.0[.]dummy/collect

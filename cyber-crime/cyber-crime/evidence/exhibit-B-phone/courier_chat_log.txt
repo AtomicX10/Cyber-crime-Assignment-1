@@ -1,0 +1,9 @@
+=== Exhibit B: Chat Application Export (dummy contact "Courier-7") ===
+[2026-03-16 09:02] Suspect: Batch 3 ready, 6 cards. Same drop point?
+[2026-03-16 09:05] Courier-7: Yes. Confirm ATM list before evening.
+[2026-03-16 09:07] Suspect: Sending coords now.
+[2026-03-16 09:07] Suspect: [location shared - see gps_coordinates.csv row GPS-004]
+[2026-03-16 20:41] Courier-7: 3 cards cleared, 2 blocked after 1st withdrawal.
+[2026-03-16 20:42] Suspect: Understood, rotate the rest tomorrow AM.
+[2026-03-18 07:15] Courier-7: Cash converted, sending your cut via usual account.
+[2026-03-18 07:16] Suspect: Confirmed. Delete this thread after.

@@ -1,0 +1,12 @@
+=== Exhibit A: Skimmer Device Configuration Readout ===
+Device model (dummy): PhantomSkim-X2 overlay unit
+Firmware version: 2.1
+Storage: 4GB onboard flash
+Comms module: Bluetooth 4.0 LE + backup GSM SIM slot (SIM not present at seizure)
+Camera module: 1x pinhole, 720p, motion-triggered
+Power source: Li-Po 850mAh, internal
+Bluetooth pairing MAC (dummy): AA:BB:CC:00:11:22
+Last data offload timestamp (dummy): 2026-03-18T18:02:10Z
+Total capture records at seizure: 6
+Physical installation notes: Overlay fitted over card-slot bezel of ATM unit;
+  camera positioned above PIN pad, angled downward.
